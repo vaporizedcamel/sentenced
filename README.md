@@ -8,6 +8,14 @@ Yes, it was vibe-coded. You can fork it as you wish, for non-commercial use.
 It uses the mighty abundance of Tatoeban sentence treasure trove.
 
 
+## Screenshots
+
+Android build preview rendered in a browser at phone size.
+
+| Demo deck | Gap exercise | Word-order exercise |
+|---|---|---|
+| <img src="docs/screenshots/deck.png" alt="Sentenced demo deck and exercise choices" width="240"> | <img src="docs/screenshots/gap.png" alt="A Spanish sentence with a gap and four choices" width="240"> | <img src="docs/screenshots/word-order.png" alt="Spanish word tiles in the word-order exercise" width="240"> |
+
 ## Run the demo
 
 With Node.js 20 or newer:
