@@ -30,6 +30,13 @@ Spanish–English sentence pairs. Change **Settings → Gap in** to practise the
 other side. The built-in deck and basic exercises need no network connection.
 Dictionary previews may contact Wiktionary.
 
+## Import from Tatoeba
+
+Open [Tatoeba Downloads](https://tatoeba.org/en/downloads) and choose
+**Sentence pairs**. Pick the language you want to practise and the translation
+language, then download the TSV file. In Sentenced, go to **Decks → Choose
+file**, select the TSV, and click **Save and study**.
+
 ## Add a deck
 
 1. Copy `decks/es-en-demo.json` and give the copy a unique `id`.
