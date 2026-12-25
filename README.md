@@ -4,6 +4,10 @@ Sentenced turns bilingual sentences into gap and word-order exercises. Progress
 is stored on the device. French has extra linguistic tools, while basic
 practice works with a bilingual deck and no dictionaries.
 
+Yes, it was vibe-coded. You can fork it as you wish, for non-commercial use.
+It uses the mighty abundance of Tatoeban sentence treasure trove.
+
+
 ## Run the demo
 
 With Node.js 20 or newer:
