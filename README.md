@@ -10,7 +10,7 @@ It uses the mighty abundance of Tatoeban sentence treasure trove.
 
 ## Screenshots
 
-Android build preview rendered in a browser at phone size.
+Android build preview.
 
 | Demo deck | Gap exercise | Word-order exercise |
 |---|---|---|
