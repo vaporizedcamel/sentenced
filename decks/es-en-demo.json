@@ -1,0 +1,9 @@
+{
+  "id": "demo-es-en",
+  "name": "Przykład: hiszpański → angielski",
+  "nameEn": "Sample: Spanish → English",
+  "srcLang": "es-ES",
+  "tgtLang": "en-US",
+  "sentences": "es-en-demo.tsv",
+  "attribution": "Sentenced · original sample sentences"
+}

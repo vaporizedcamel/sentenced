@@ -1,0 +1,8 @@
+/dist/
+/local-data/
+/*.local.json
+*.keystore
+*.jks
+*.apk
+__pycache__/
+.DS_Store
