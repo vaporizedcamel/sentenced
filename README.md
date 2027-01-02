@@ -8,6 +8,7 @@ Yes, it was vibe-coded, first in Opus 5.5, then polished in Sol 6.2.
 You can fork it as you wish, for non-commercial use.
 It uses the mighty abundance of Tatoeban sentence treasure trove.
 You can chuck a dollar if you like how I spend my time:
+https://ko-fi.com/artykulynaukowe
 
 ## Screenshots
 
